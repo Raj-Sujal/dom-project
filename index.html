@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Task App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <h1>My Tasks</h1>
+  <button id="themeBtn">Dark mode</button>
+</div>
+
+<div class="box">
+  <form id="taskForm">
+    <input type="text" id="taskInput" placeholder="Add a new task..." required>
+    <select id="catInput">
+      <option>Work</option>
+      <option>Personal</option>
+      <option>Study</option>
+      <option>Other</option>
+    </select>
+    <button type="submit">Add</button>
+  </form>
+</div>
+
+<div class="filters">
+  <button class="fbtn active" data-f="all">All</button>
+  <button class="fbtn" data-f="active">Active</button>
+  <button class="fbtn" data-f="done">Done</button>
+  <button id="clearBtn" style="margin-left:auto;">Clear done</button>
+</div>
+
+
+<ul id="list"></ul>
+<p id="empty">No tasks yet. Add one above!</p>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
